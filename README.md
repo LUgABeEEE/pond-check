@@ -2,7 +2,7 @@
 
 ![Node >= 22](https://img.shields.io/badge/Node-%3E%3D%2022-339933?logo=node.js&logoColor=white)
 ![dependencies 0](https://img.shields.io/badge/dependencies-0-2ea44f)
-![license MIT](https://img.shields.io/badge/license-MIT-blue)
+![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)
 
 **一句话**：pond-check 是一个**只读**的命令行体检工具——扫一遍你机器上所有在跑的 AI Agent（「鱼」），出一页体检报告：**谁活着 · 今天干了啥 · 哪儿坏了 · 怎么修**。
 
@@ -196,4 +196,4 @@ chmod +x ~/.local/bin/pond-check
 
 ## 许可
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
